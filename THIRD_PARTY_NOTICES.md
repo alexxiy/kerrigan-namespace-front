@@ -30,6 +30,9 @@ a2c14e09b8882fbde860cf4bf09cb92b94e4e810ff2d434b2702881e31988888  js/vendor/hash
 5eeeeb408e799060c2c0848c4be39e91a75bc7342c77565b8e9dbcafb6815cb7  js/vendor/wordlist.js
 ```
 
+`js/vendor/package.json` is not vendored and not listed: it only tells node, which runs the
+tests, that the bundles are ES modules.
+
 ## MIT License
 
 Applies to the projects marked MIT above, with these copyright notices:

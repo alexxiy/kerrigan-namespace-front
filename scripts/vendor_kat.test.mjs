@@ -70,7 +70,9 @@ check("BIP-39 generated phrase: 12 words with a valid checksum", fresh.split(" "
 // The checksums THIRD_PARTY_NOTICES.md lists, in `sha256sum` format, against the files.
 const notices = fs.readFileSync(path.join(ROOT, "THIRD_PARTY_NOTICES.md"), "utf8");
 const listed = [...notices.matchAll(/^([0-9a-f]{64}) {2}(js\/vendor\/\S+)$/gm)];
-const vendorFiles = fs.readdirSync(path.join(ROOT, "js", "vendor")).map((f) => `js/vendor/${f}`).sort();
+// Not package.json: it is the folder's own, telling node that the bundles are ES modules.
+const vendorFiles = fs.readdirSync(path.join(ROOT, "js", "vendor")).filter((f) => f !== "package.json")
+    .map((f) => `js/vendor/${f}`).sort();
 check("every file in js/vendor/ has a listed checksum",
     JSON.stringify(listed.map((m) => m[2]).sort()) === JSON.stringify(vendorFiles));
 for (const [, sum, file] of listed) {
