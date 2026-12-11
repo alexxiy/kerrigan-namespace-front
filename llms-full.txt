@@ -69,7 +69,7 @@ Prices are shown in KRGN. The registrar's API carries amounts as integers in sat
 
 ## Languages
 
-The app is available in 13 languages: English (en), Russian (ru), Ukrainian (uk), Belarusian (be), German (de), Spanish (es), Portuguese (pt), Turkish (tr), Azerbaijani (az), Japanese (ja), Korean (ko), Chinese (zh) and Vietnamese (vi).
+The app is available in 15 languages: English (en), Russian (ru), Ukrainian (uk), Belarusian (be), German (de), Spanish (es), Portuguese (pt), Turkish (tr), Azerbaijani (az), Japanese (ja), Korean (ko), Chinese (zh), Vietnamese (vi), Arabic (ar) and Persian (fa); in Arabic and Persian the pages read right to left.
 
 ## FAQ
 
@@ -96,6 +96,7 @@ In KRGN in the app, and as integer satoshis (1 KRGN = 100,000,000 satoshis) in t
 - Website: https://kerrigan-name.space/
 - App: https://kerrigan-name.space/app
 - Documentation: https://docs.kerrigan-name.space/
+- Explorer (every name and change of the registry, each name's proof checked in the browser): https://explorer.kerrigan-name.space/
 - How to verify the app: https://kerrigan-name.space/security.html
 - Source code of the indexer: https://github.com/alexxiy/kerrigan-namespace-indexer
 - Source code of this website and app: https://github.com/alexxiy/kerrigan-namespace-front

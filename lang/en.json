@@ -105,6 +105,7 @@
     "footer": {
         "created_by": "by",
         "docs": "Docs",
+        "explorer": "Explorer",
         "security": "Security",
         "terms": "Terms"
     },

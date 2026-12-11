@@ -18,6 +18,7 @@ A name is registered by sending a shielded KRGN payment to the protocol address 
 ## Docs
 
 - [Documentation](https://docs.kerrigan-name.space/): protocol, prices, operations, API and proofs.
+- [Explorer](https://explorer.kerrigan-name.space/): every name, owner key, address and change of the registry, with each name's proof checked in the browser ([its llms.txt](https://explorer.kerrigan-name.space/llms.txt)).
 - [Trust and privacy](https://docs.kerrigan-name.space/trust-and-privacy/)
 - [Full summary for language models](https://kerrigan-name.space/llms-full.txt)
 
